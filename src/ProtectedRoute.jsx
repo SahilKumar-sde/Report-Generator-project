@@ -1,17 +1,4 @@
-// import { Navigate } from "react-router-dom";
-// import { auth } from "./firebase";
 
-// export default function ProtectedRoute({ children }) {
-//   const user = auth.currentUser;
-
-//   if (!user || user.email !== "sahil@gvidealpha.com") {
-//     console.log("user  not register succesfully");
-//     return <Navigate to="/" />;
-    
-//   }
-
-//   return children;
-// }
 
 
 import { Navigate } from "react-router-dom";
